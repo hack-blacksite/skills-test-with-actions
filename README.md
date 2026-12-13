@@ -1,16 +1,28 @@
 # Test with Actions
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
+Repositorio de práctica del curso **Test with Actions** de GitHub Skills, generado desde la plantilla `skills/test-with-actions`. Su objetivo es practicar la automatización de pruebas con GitHub Actions sobre un módulo pequeño de Python.
 
-Hey ATLAS-PTY!
+## Contenido
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+- `src/calculations.py` — funciones de ejemplo: `area_of_circle(radius)`, `get_nth_fibonacci(n)` y `divide_by_zero()` (esta última sirve para comprobar cómo se comporta una prueba que falla).
+- `tests/calculations_test.py` — pruebas unitarias con `unittest` para el módulo anterior.
+- `.github/workflows/python-package.yml` — flujo **Python package**: en cada pull request hacia `main` prueba con Python 3.10, 3.11 y 3.12, instala las dependencias, verifica la sintaxis con `flake8` y ejecuta `pytest`.
+- `.github/workflows/python-coverage.yml` — flujo **Python coverage**: en cada pull request hacia `main` ejecuta las pruebas con cobertura y publica el resumen en el propio pull request.
+- `.github/workflows/0-welcome.yml` a `4-final-step.yml` — flujos de avance del curso de GitHub Skills.
+- `requirements.txt` — dependencias de desarrollo y prueba (`pytest`, `flake8`, `coverage`, entre otras).
+- `.devcontainer/` — configuración del entorno de desarrollo en contenedor.
 
-Remember, it's self-paced so feel free to take a break! ☕️
+## Ejecutar las pruebas localmente
 
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/ATLAS-PTY/skills-test-with-actions/issues/1)
+```bash
+pip install -r requirements.txt
+pytest
+```
 
----
+## Seguridad
 
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
+Este repositorio no contiene claves, tokens ni credenciales. No se deben añadir secretos al código: si un flujo los necesitara, deben configurarse como secretos de GitHub Actions.
 
+## Licencia
+
+MIT. Consulta el archivo [`LICENSE`](LICENSE). El material del curso pertenece a GitHub Skills.
