@@ -6,7 +6,7 @@ Repositorio de práctica del curso **Test with Actions** de GitHub Skills, gener
 
 - `src/calculations.py` — funciones de ejemplo: `area_of_circle(radius)`, `get_nth_fibonacci(n)` y `divide_by_zero()` (esta última sirve para comprobar cómo se comporta una prueba que falla).
 - `tests/calculations_test.py` — pruebas unitarias con `unittest` para el módulo anterior.
-- `.github/workflows/python-package.yml` — flujo **Python package**: en cada pull request hacia `main` instala Python 3.10, instala las dependencias, verifica la sintaxis con `flake8` y ejecuta `pytest`.
+- `.github/workflows/python-package.yml` — flujo **Python package**: en cada pull request hacia `main` prueba con Python 3.10, 3.11 y 3.12, instala las dependencias, verifica la sintaxis con `flake8` y ejecuta `pytest`.
 - `.github/workflows/python-coverage.yml` — flujo **Python coverage**: en cada pull request hacia `main` ejecuta las pruebas con cobertura y publica el resumen en el propio pull request.
 - `.github/workflows/0-welcome.yml` a `4-final-step.yml` — flujos de avance del curso de GitHub Skills.
 - `requirements.txt` — dependencias de desarrollo y prueba (`pytest`, `flake8`, `coverage`, entre otras).
